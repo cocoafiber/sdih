@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fashion × Deep Tech Insights Report · Sustainable Design Impact Hub</title>
+<meta name="description" content="What an interdisciplinary convening of leading industry experts, deep tech founders, educators, and emerging talent learned about moving innovation from its breakthrough moment to industrial adoption. Download the Sustainable Design Impact Hub Fashion × Deep Tech Insights Report.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;border-radius:0}
+:root{--k:#000;--w:#fff;--g:#777;--l:#e6e6e6}
+body{font-family:'DM Sans',sans-serif;color:var(--k);background:#fff;line-height:1.55;font-size:17px}
+h1,h2,h3,.serif{font-family:'Crimson Text',serif;font-weight:600}
+a{color:inherit}
+header{position:absolute;top:0;left:0;right:0;padding:28px 6vw;z-index:3;display:flex;justify-content:space-between;align-items:center}
+header img{height:46px}
+header a.back{color:#fff;text-shadow:0 1px 8px #000;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;text-decoration:none}
+.hero{position:relative;min-height:88vh;background:#000;color:#fff;display:grid;grid-template-columns:1fr 1fr}
+.hero .txt{padding:150px 6vw 80px;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.hero .img{background:url(hero.jpg) center/cover;filter:grayscale(.15)}
+.kick{font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:700;margin-bottom:22px}
+.hero h1{font-size:clamp(46px,6.4vw,92px);line-height:.98;margin-bottom:26px}
+.hero h1 i{font-weight:400}
+.hero p.lede{font-size:21px;max-width:30em;color:#ddd;margin-bottom:34px}
+.btn{display:inline-block;background:#fff;color:#000;border:0;padding:16px 32px;font:700 13px 'DM Sans',sans-serif;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;text-decoration:none}
+.btn.dark{background:#000;color:#fff}
+.btn:hover{opacity:.85}
+.meta{margin-top:30px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#aaa}
+section{padding:96px 6vw}
+.wrap{max-width:1100px;margin:0 auto}
+.about{display:grid;grid-template-columns:1fr 1.2fr;gap:70px;align-items:start}
+.about h2{font-size:clamp(36px,4.4vw,58px);line-height:1.05}
+.about p{margin-bottom:18px;font-size:18px}
+.stats{background:#000;color:#fff;padding:70px 6vw}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+.stats .n{font-family:'Crimson Text',serif;font-size:64px;font-weight:600;line-height:1}
+.stats .l{font-size:14px;color:#bbb;margin-top:6px}
+.dl{background:#f4f4f4}
+.dl .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.dl img.cover{width:100%;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.dl h2{font-size:clamp(38px,4.6vw,60px);margin-bottom:10px}
+.dl h2 i{font-weight:400}
+.dl .sub{color:#444;margin-bottom:34px;font-size:18px}
+form .row{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.f{position:relative;margin-bottom:26px}
+.f input,.f select{width:100%;border:0;border-bottom:1.5px solid #000;background:transparent;padding:22px 0 8px;font:400 17px 'DM Sans',sans-serif;outline:none;border-radius:0;appearance:none;-webkit-appearance:none}
+.f label{position:absolute;left:0;top:20px;color:#666;font-size:17px;pointer-events:none;transition:.15s}
+.f input:focus+label,.f input:not(:placeholder-shown)+label,.f.sel label{top:0;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.f select{cursor:pointer;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='8'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='black' stroke-width='1.5'/%3E%3C/svg%3E") right 4px center no-repeat}
+.f input:focus{border-bottom-width:3px}
+.chk{display:flex;gap:12px;font-size:14px;color:#333;margin:6px 0 24px;align-items:flex-start}
+.chk input{margin-top:4px;width:18px;height:18px;accent-color:#000;flex:none}
+.priv{font-size:13px;color:#555;margin-top:18px}
+.hp{position:absolute;left:-9999px}
+#ok{display:none;background:#000;color:#fff;padding:44px}
+#ok h3{font-size:40px;margin-bottom:12px}
+#ok p{color:#ddd;margin-bottom:26px}
+#err{color:#b00020;font-size:14px;margin-top:14px;display:none}
+.ins h2{font-size:clamp(36px,4.4vw,58px);line-height:1.05;margin-bottom:46px;max-width:14em}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid #000}
+.card{padding:30px 30px 34px 0;border-bottom:1px solid var(--l)}
+.card .num{font-size:13px;letter-spacing:.2em;font-weight:700;color:var(--g)}
+.card h3{font-size:28px;line-height:1.12;margin-top:10px}
+.partners{background:#000;color:#fff}
+.partners h2{font-size:clamp(34px,4vw,52px);margin-bottom:34px}
+.lead{border:1px solid #666;padding:28px 34px;margin-bottom:34px;font-family:'Crimson Text',serif;font-size:30px;font-weight:600}
+.lead span{display:block;font:700 12px 'DM Sans';letter-spacing:.2em;text-transform:uppercase;color:#bbb;margin-bottom:8px}
+.plist{display:flex;flex-wrap:wrap;gap:10px 28px;color:#ccc;font-size:16px}
+.cta{text-align:center}
+.cta h2{font-size:clamp(38px,5vw,70px);line-height:1.02;margin-bottom:18px}
+footer{padding:36px 6vw;border-top:1px solid var(--l);display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;font-size:13px;color:#555}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.hero .img{height:300px;order:-1}.hero .txt{padding:60px 6vw}header{position:relative;background:#000}.about,.dl .wrap{grid-template-columns:1fr;gap:36px}.stats .wrap{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr}form .row{grid-template-columns:1fr}.dl img.cover{max-width:340px}}
+</style>
+</head>
+<body>
+<header><img src="logo_white.png" alt="Sustainable Design Impact Hub"><a class="back" href="https://sustainabledesignimpacthub.com">← Back to the Hub</a></header>
+
+<div class="hero">
+ <div class="txt">
+  <div class="kick">Insights Report · 2026</div>
+  <h1>Fashion <i>×</i> Deep Tech</h1>
+  <p class="lede">What an interdisciplinary convening of leading industry experts, deep tech founders, educators, and emerging talent learned about moving innovation from its breakthrough moment to industrial adoption.</p>
+  <div><a class="btn" href="#download">Download the report</a></div>
+  <p class="meta">Sustainable Design Impact Hub · Newlab, Brooklyn · September 17, 2026</p>
+ </div>
+ <div class="img" role="img" aria-label="Panel discussion at the Hub"></div>
+</div>
+
+<div class="stats"><div class="wrap">
+ <div><div class="n">171</div><div class="l">participants</div></div>
+ <div><div class="n">27</div><div class="l">speakers &amp; moderators</div></div>
+ <div><div class="n">16</div><div class="l">Innovation Gallery exhibitors</div></div>
+ <div><div class="n">11 of 16</div><div class="l">already scaling or on the market</div></div>
+</div></div>
+
+<section><div class="wrap about">
+ <h2>The science is working. The system is not.</h2>
+ <div>
+  <p>Across six sessions and sixteen exhibitors, one pattern repeated. Speakers rarely questioned whether next-generation materials can perform. They kept returning to how a material gets bought: who it must satisfy, what it must fit into, how it is proven, who pays for the proof, and who is trained to carry it forward.</p>
+  <p>This report distills seven insights from the Fashion × Deep Tech Edition of the Sustainable Design Impact Hub, in the speakers’ own words, with a clear “so what” for founders, brands, educators and funders.</p>
+ </div>
+</div></section>
+
+<section class="dl" id="download"><div class="wrap">
+ <img class="cover" src="cover.jpg" alt="Fashion × Deep Tech Insights Report cover">
+ <div>
+  <h2>Download <i>now</i></h2>
+  <p class="sub">Tell us a little about yourself and the full report is yours.</p>
+  <form id="f" name="insights-download" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field">
+   <input type="hidden" name="form-name" value="insights-download">
+   <p class="hp"><label>Don’t fill this out <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+   <div class="row">
+    <div class="f"><input name="first-name" id="fn" placeholder=" " required autocomplete="given-name"><label for="fn">First name*</label></div>
+    <div class="f"><input name="last-name" id="ln" placeholder=" " required autocomplete="family-name"><label for="ln">Last name*</label></div>
+   </div>
+   <div class="row">
+    <div class="f"><input name="organization" id="org" placeholder=" " required autocomplete="organization"><label for="org">Company / organization*</label></div>
+    <div class="f"><input name="job-title" id="jt" placeholder=" " required autocomplete="organization-title"><label for="jt">Job title*</label></div>
+   </div>
+   <div class="row">
+    <div class="f sel"><select name="country" id="co" required><option value="">Select a country*</option></select><label for="co" style="display:none">Country</label></div>
+    <div class="f"><input type="email" name="email" id="em" placeholder=" " required autocomplete="email"><label for="em">Email*</label></div>
+   </div>
+   <label class="chk"><input type="checkbox" name="newsletter" value="yes"><span>I’d like to receive news from the Sustainable Design Impact Hub, including the next Hub. I can opt out at any time.</span></label>
+   <button class="btn dark" type="submit">Download now</button>
+   <p id="err">Something went wrong. Please try again, or email team@sustainabledesignimpacthub.com.</p>
+   <p class="priv">We process your personal data as described in our privacy policy.</p>
+  </form>
+  <div id="ok" role="status">
+   <h3>Thank you.</h3>
+   <p>Your download should start automatically. If it doesn’t, use the button below.</p>
+   <a class="btn" id="dlink" href="SDIH_Fashion_x_Deep_Tech_Insights_Report.pdf" download>Download the report (PDF)</a>
+  </div>
+ </div>
+</div></section>
+
+<section class="ins"><div class="wrap">
+ <div class="kick">Inside the report</div>
+ <h2>Seven things the room told us.</h2>
+ <div class="cards">
+  <div class="card"><div class="num">01</div><h3>Past failures were read as market rejection.</h3></div>
+  <div class="card"><div class="num">02</div><h3>Enthusiasm is cheap.</h3></div>
+  <div class="card"><div class="num">03</div><h3>“Drop-in” is the winning design principle.</h3></div>
+  <div class="card"><div class="num">04</div><h3>Labs can make a sample. Few can afford the pilot that proves it.</h3></div>
+  <div class="card"><div class="num">05</div><h3>The business case beats the sustainability case, and pull may have to be built.</h3></div>
+  <div class="card"><div class="num">06</div><h3>The problem has to belong to the brand.</h3></div>
+  <div class="card"><div class="num">07</div><h3>Talent and stewardship are the slow variables.</h3></div>
+ </div>
+</div></section>
+
+<section class="partners"><div class="wrap">
+ <h2>Made possible by our partners.</h2>
+ <div class="lead"><span>Innovation Partner and lead sponsor</span>Mercedes-Benz Research &amp; Development North America</div>
+ <div class="plist"><span>Mercedes-Benz of Manhattan</span><span>FIT</span><span>Yale CBEY</span><span>ASRC</span><span>Western Alliance Bank</span><span>Lonely Whale</span><span>Bjorn Qorn</span><span>St Buena Vida</span><span>Just Ice Tea</span><span>Esspo</span><span>From the Source</span><span>Peace Boat US</span><span>Fusion Fashion Tech Society</span></div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+ <h2>Partner with the next Hub.</h2>
+ <p style="margin-bottom:28px;font-size:19px">Sponsor, host, or put a challenge in front of the room.</p>
+ <a class="btn dark" href="mailto:team@sustainabledesignimpacthub.com">Get in touch</a>
+</div></section>
+
+<footer><span>© 2026 Sustainable Design Impact Hub</span><span><a href="mailto:team@sustainabledesignimpacthub.com">team@sustainabledesignimpacthub.com</a></span></footer>
+
+<script>
+(function(){
+ var sel=document.getElementById('co'),dn=new Intl.DisplayNames(['en'],{type:'region'}),L=[];
+ for(var a=65;a<=90;a++)for(var b=65;b<=90;b++){var c=String.fromCharCode(a,b);try{var n=dn.of(c);if(n&&n!==c&&!/Unknown/.test(n))L.push(n)}catch(e){}}
+ L.sort(function(x,y){return x.localeCompare(y)}).forEach(function(n){var o=document.createElement('option');o.value=o.textContent=n;sel.appendChild(o)});
+ var f=document.getElementById('f');
+ f.addEventListener('submit',function(e){
+  e.preventDefault();
+  var btn=f.querySelector('button');btn.disabled=true;btn.textContent='Sending…';
+  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
+  .then(function(r){if(!r.ok)throw 0;f.style.display='none';document.getElementById('ok').style.display='block';
+    var a=document.getElementById('dlink');a.click();})
+  .catch(function(){btn.disabled=false;btn.textContent='Download now';document.getElementById('err').style.display='block'});
+ });
+})();
+</script>
+</body></html>
